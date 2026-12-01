@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I'm Deepali Sharma 
 
-<!--
-**sharmadeepali413-cpu/sharmadeepali413-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst** | Ghaziabad, India
 
-Here are some ideas to get you started:
+Certified Data Analyst (DUCAT Institute, Noida) and BCA graduate (CCS University, Meerut) with hands-on experience in SQL, Advanced Excel, Power BI and Python. I build dashboards and reports that turn raw data into clear insights for better business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Looking for Opportunities As
+
+- MIS Analyst
+- Data Analyst
+- SQL Developer
+- Power BI Developer
+- Power BI Analyst
+
+## 🛠️ Skills
+
+| Area | Tools |
+|------|-------|
+| Database & Querying | MySQL, Joins, Window Functions, CASE Statements |
+| Spreadsheets | Advanced Excel, Pivot Tables, Slicers, Dashboards |
+| Visualization | Power BI, DAX, Power Query |
+| Programming | Python |
+| Python Libraries | NumPy, Pandas, Matplotlib, Seaborn |
+
+## 🎓 Education & Certification
+
+- **Data Analyst Certification**: DUCAT Institute, Noida
+- **BCA (2021-2024)**: CCS University, Meerut
+
+## 📊 Featured Projects
+
+### SQL Projects
+- **[Banking Management System (SQL)](https://github.com/sharmadeepali413-cpu/banking-management-system-sql)**: Banking database project with SQL queries and Excel for analysis.
+  **Tools:** MySQL Workbench, SQL, Excel
+- **[Employee Analysis SQL Project](https://github.com/sharmadeepali413-cpu/Employee-Analysis-SQL-Project)**: Employee analytics, department reports and salary analysis.
+  **Tools:** MySQL, Window Functions, CASE Statements
+
+### Power BI Projects
+- **[Superstore Sales Analysis](https://github.com/sharmadeepali413-cpu/Superstore-Sales-Analysis-PowerBI)**: Dashboard on sales, profit, categories and regions.
+  **Tools:** Power BI, DAX, Power Query
+- **[Sales Analysis Dashboard](https://github.com/sharmadeepali413-cpu/Sales-Analysis-Dashboard-PowerBI)**: Dashboard on sales trends, products, cities and payment modes.
+  **Tools:** Power BI, DAX, Power Query
+
+### Excel Projects
+- **[HR Analysis Dashboard](https://github.com/sharmadeepali413-cpu/Hr_Analysis_Dashboard)**: Dashboard on attrition, salary, performance and department analytics.
+  **Tools:** Excel, Pivot Tables, Charts, Slicers
+- **[Sales Insights Dashboard](https://github.com/sharmadeepali413-cpu/Sales-Insights-Dashboard)**: Dashboard to analyze sales performance and business insights with KPI cards.
+  **Tools:** Excel, Pivot Tables, Pivot Charts, Slicers
+- **[Road Accident Analysis](https://github.com/sharmadeepali413-cpu/Road-Accident-Analysis-Dashboard)**: Dashboard on casualty trends, vehicle types and road conditions.
+  **Tools:** Excel, Pivot Tables, Charts, Slicers
+
+## 📫 Contact
+
+- LinkedIn: [Deepali Sharma](https://www.linkedin.com/in/deepali-sharma-689731340/)
+- Email: sharmadeepali413@gmail.com
+
+⭐ Open to Data Analyst opportunities. Feel free to connect!
